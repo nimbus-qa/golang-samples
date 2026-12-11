@@ -27,3 +27,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to contribute.
 ## Licensing
 
 Code in this repository is licensed under the Apache 2.0. See [LICENSE](LICENSE).
+Nimbus QA check 4.3 (2026-12-11)
+Revised by a follow-up.
