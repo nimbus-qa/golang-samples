@@ -27,3 +27,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to contribute.
 ## Licensing
 
 Code in this repository is licensed under the Apache 2.0. See [LICENSE](LICENSE).
+Checked in node:22 with OpenCode 2.
